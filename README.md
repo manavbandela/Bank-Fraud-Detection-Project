@@ -1,5 +1,3 @@
-# Name : Manav Bandela
-
 # Bank Fraud Detection Project
 
 This project focuses on synthetic data generation, relational database management, create a dashboard to identify fraudulent banking transactions. Follow the steps below to set up your environment and replicate the analysis.
