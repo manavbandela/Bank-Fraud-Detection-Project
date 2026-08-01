@@ -1,0 +1,26 @@
+# Generated database (rebuilt by running Synthetic Generation.ipynb — Step 1
+# in README.md). At ~330MB it's well over GitHub's per-file limits, so it's
+# excluded rather than committed.
+Bank_Fraud_Project.db
+*.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Common OS/editor junk
+Thumbs.db
+.vscode/

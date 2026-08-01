@@ -1,0 +1,15 @@
+# Web Framework & Dashboard
+streamlit
+
+# Data Manipulation and Math
+pandas
+numpy
+
+# Visualization
+plotly
+matplotlib
+seaborn
+
+# Utilities
+pathlib
+datetime
